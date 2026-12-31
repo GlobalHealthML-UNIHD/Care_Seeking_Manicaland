@@ -1,0 +1,24 @@
+# Python environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Written by a run: figures and stored results of the slowest simulations
+/figures/
+/figures_dummy/
+/cache/
+
+# Results of runs with the survey data stay on the computer (see "Privacy" in README.md)
+*_survey*
+
+# Never commit survey data, even if a copy ends up here by accident
+/survey_data/
+*.csv
+*.xlsx
+*.xls
+*.dta
+*.sav
+
+# The dummy data are invented
+!/dummy_data/**/*.csv
+!/dummy_data/**/*.xlsx
